@@ -1,0 +1,7 @@
+opencv-python
+ultralytics
+matplotlib
+pillow
+easyocr
+numpy
+mysql-connector-python
